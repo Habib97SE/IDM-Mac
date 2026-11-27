@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.idmpart
+*.idmstate
+# Never commit an extension signing key or packed extension
+*.pem
+*.crx
+.env

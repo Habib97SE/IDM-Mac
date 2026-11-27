@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "IDM for Mac",
+  "version": "0.1.0",
+  "description": "Hands file downloads to the IDM Mac app for faster, resumable downloads.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3OGLNB/B1hWWZdVal5qQ6WgIMj5g02O1s1OOXLlXGC4xC4Bbgohz1Lp8vLEWBF2UqYlHQ+nEp9pRs7aoP/SSDm1t0GsQ9j1Ri00EFGhcHGq69tNgT/Kp8jA/MpZ3yV3Fez0cAPz55JtYER+8KsH25UfEQb3QIsf17n+tskzjKrRDw/cpezgLqrXs2uPLg8U/tKC30bQW/tBgXhFvvbLK9EA85zUh1kQjmMYNEKluHra6UfYbE3U3a44VgC/qmf9fenlRVyJUg0y8i4RpuPfMEkTxRmC4jljPrT06as+kcdAyZYfaSGFn94bl802qbEPmhDA9M1b+U9BHoBD1MfkIqwIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": ["downloads", "cookies", "nativeMessaging", "storage", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "IDM for Mac", "default_popup": "popup.html" }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root { color-scheme: light dark; --muted: #6b7280; --ok: #15803d; --bad: #b91c1c; }
+      body { font: 13px -apple-system, system-ui, sans-serif; width: 320px; margin: 12px; }
+      h1 { font-size: 15px; margin: 0 0 10px; }
+      .row { display: flex; align-items: center; justify-content: space-between; margin: 8px 0; }
+      label { font-weight: 600; }
+      textarea, input[type="number"] { width: 100%; box-sizing: border-box; font: inherit; margin-top: 4px; }
+      textarea { height: 64px; resize: vertical; }
+      .hint, #activity { color: var(--muted); font-size: 12px; }
+      #status.ok { color: var(--ok); }
+      #status.bad { color: var(--bad); }
+      #activity { list-style: none; padding: 0; margin: 4px 0 0; }
+      #activity li { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 2px 0; }
+      button { font: inherit; }
+    </style>
+  </head>
+  <body>
+    <h1>IDM for Mac</h1>
+    <div class="row">
+      <label for="enabled">Take over downloads</label>
+      <input type="checkbox" id="enabled" />
+    </div>
+    <div class="row">
+      <span id="status">Checking connection…</span>
+      <button id="recheck">Check</button>
+    </div>
+    <div>
+      <label for="extensions">File types</label>
+      <textarea id="extensions" spellcheck="false"></textarea>
+      <div class="hint">Other files are taken over when their type is video, audio or an archive.</div>
+    </div>
+    <div>
+      <label for="minSize">Ignore files smaller than (KB)</label>
+      <input type="number" id="minSize" min="0" step="1" />
+    </div>
+    <div>
+      <label>Recent activity</label>
+      <ul id="activity"></ul>
+    </div>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
